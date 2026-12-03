@@ -1,0 +1,39 @@
+crons:
+  - name: stale-digest
+    description: "Monthly email to the team listing creators whose followers or rate need rechecking (1st, 10am IST)"
+    cron: "30 4 1 * *"
+    endpoint: "{{BASE_URL}}/api/cron/stale-digest"
+    method: POST
+    # Cron endpoints must ack 2xx immediately; enqueue/background the actual work.
+    enabled: true
+  - name: legal-consult-sweep
+    description: "Daily 10am IST: flags lawyer bookings unconfirmed after 3 working days, deletes documents 90 days after completion"
+    cron: "0 10 * * *"
+    timezone: "Asia/Kolkata"
+    endpoint: "{{BASE_URL}}/api/cron/legal-consults"
+    method: POST
+    # Cron endpoints must ack 2xx immediately; enqueue/background the actual work.
+    enabled: true
+  - name: referral-expiry
+    description: "Daily 2am IST: expires referral credits only when expiry is switched on in admin settings"
+    cron: "0 2 * * *"
+    timezone: "Asia/Kolkata"
+    endpoint: "{{BASE_URL}}/api/cron/referral-expiry"
+    method: POST
+    # Cron endpoints must ack 2xx immediately; enqueue/background the actual work.
+    enabled: true
+  - name: promo-sweep
+    description: "Every 15 min: auto-approve drafts after the review window, reminders, no-post and verification-overdue flags, release final payments"
+    cron: "*/15 * * * *"
+    timezone: "Asia/Kolkata"
+    endpoint: "{{BASE_URL}}/api/cron/promos"
+    method: POST
+    # Cron endpoints must ack 2xx immediately; enqueue/background the actual work.
+    enabled: true
+  - name: redraft-sweep
+    description: "Sends re-draft deadline reminders and refunds expired paid re-drafts every 15 minutes"
+    cron: "*/15 * * * *"
+    endpoint: "{{BASE_URL}}/api/cron/redrafts"
+    method: POST
+    # Cron endpoints must ack 2xx immediately; enqueue/background the actual work.
+    enabled: true

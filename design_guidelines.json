@@ -1,0 +1,185 @@
+{
+  "brand_identity": {
+    "name": "Cross Media",
+    "founder": "Hitesh Jain",
+    "founded_year": 2020,
+    "tagline": "Create • Promote • Grow — One Platform. Endless Possibilities.",
+    "hero_copy_options": [
+      "Build. Market. Create. Grow.",
+      "Turn Your Music Into a Movement."
+    ],
+    "positioning": "Complete music & entertainment ecosystem platform for Artists, Creators, Brands, and Enterprise."
+  },
+  "design_philosophy": {
+    "aesthetic": "Editorial Dribbble-inspired Light Mode with High-Energy Accent Gradients",
+    "background_strategy": "Pure white (#FFFFFF) and soft slate (#F8FAFC) backgrounds with clean 1px borders (#E2E8F0) and layered card depth. Never dark or murky.",
+    "accent_strategy": "Magenta/Pink to Orange Gradient (#E11D48 -> #EC4899 -> #F97316). Strictly restricted to CTAs, badges, active tabs, credit highlights, hover borders, and interactive states — NEVER full background washes.",
+    "music_motifs": [
+      "Animated CSS Audio Equalizer Bars in active states and audio player widgets",
+      "Waveform SVG line accents in header banners and section titles",
+      "Album artwork square cards with subtle vinyl spin overlay on hover",
+      "Music Player UI control bars (Play/Pause, Scrubber, Time, BPM tag)",
+      "Reel / Video thumbnail frames with glowing play button overlay",
+      "VIP Pass / Ticket-styled Credit badges for packages and balances"
+    ]
+  },
+  "typography": {
+    "font_family_heading": "'Outfit', 'Clash Display', 'Cabinet Grotesk', sans-serif",
+    "font_family_body": "'Plus Jakarta Sans', 'Satoshi', 'DM Sans', sans-serif",
+    "font_family_mono": "'JetBrains Mono', 'Space Mono', monospace",
+    "headings": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight leading-tight",
+      "h3": "text-xl sm:text-2xl font-semibold tracking-snug",
+      "h4": "text-lg font-semibold tracking-normal"
+    },
+    "body": {
+      "large": "text-lg text-slate-600 leading-relaxed font-normal",
+      "default": "text-base text-slate-600 leading-relaxed font-normal",
+      "small": "text-sm text-slate-500 leading-normal font-medium",
+      "tiny": "text-xs text-slate-400 font-medium tracking-wide uppercase"
+    },
+    "credit_display": "font-mono font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#E11D48] to-[#F97316]"
+  },
+  "color_palette": {
+    "background": {
+      "main": "#FFFFFF",
+      "secondary": "#F8FAFC",
+      "tertiary": "#F1F5F9",
+      "card": "#FFFFFF",
+      "card_hover": "#FAFAFA"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#334155",
+      "muted": "#64748B",
+      "light": "#94A3B8"
+    },
+    "border": {
+      "default": "#E2E8F0",
+      "subtle": "#F1F5F9",
+      "active": "#EC4899"
+    },
+    "gradient_accent": {
+      "css": "bg-gradient-to-r from-[#E11D48] via-[#EC4899] to-[#F97316]",
+      "hover_css": "hover:from-[#D97706] hover:to-[#E11D48]",
+      "text_css": "text-transparent bg-clip-text bg-gradient-to-r from-[#E11D48] via-[#EC4899] to-[#F97316]",
+      "border_css": "border-transparent bg-origin-border bg-gradient-to-r from-[#E11D48] to-[#F97316]"
+    },
+    "status": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6",
+      "neutral": "#64748B"
+    }
+  },
+  "component_styling": {
+    "buttons": {
+      "primary": "bg-gradient-to-r from-[#E11D48] via-[#EC4899] to-[#F97316] text-white font-semibold shadow-md shadow-pink-500/20 hover:shadow-lg hover:shadow-pink-500/35 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 rounded-full px-6 py-3 text-sm",
+      "secondary": "bg-slate-900 text-white font-semibold hover:bg-slate-800 shadow-sm hover:-translate-y-0.5 transition-all duration-200 rounded-full px-6 py-3 text-sm",
+      "outline": "border border-slate-200 bg-white text-slate-800 font-semibold hover:border-pink-300 hover:text-pink-600 hover:bg-pink-50/50 transition-all duration-200 rounded-full px-5 py-2.5 text-sm",
+      "ghost": "text-slate-600 font-medium hover:text-slate-900 hover:bg-slate-100 transition-colors rounded-lg px-4 py-2 text-sm"
+    },
+    "cards": {
+      "default": "bg-white border border-slate-200/80 rounded-2xl p-6 shadow-sm hover:shadow-xl hover:border-pink-300/60 hover:-translate-y-1 transition-all duration-300 relative overflow-hidden",
+      "flat": "bg-slate-50 border border-slate-200/60 rounded-2xl p-6",
+      "featured": "bg-white border-2 border-pink-500/80 rounded-2xl p-6 shadow-xl shadow-pink-500/10 relative"
+    },
+    "badges": {
+      "accent": "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-gradient-to-r from-pink-500/10 to-orange-500/10 text-pink-600 border border-pink-200",
+      "dark": "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-slate-900 text-white",
+      "green": "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200"
+    },
+    "inputs": {
+      "default": "w-full bg-slate-50/80 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pink-500/40 focus:border-pink-500 transition-all text-sm"
+    }
+  },
+  "pricing_packages": [
+    {
+      "id": "launch",
+      "name": "Launch",
+      "badge": "Starter Artists",
+      "price_inr": 10000,
+      "purchased_credits": 10000,
+      "bonus_credits": 1000,
+      "total_credits": 11000,
+      "is_popular": false,
+      "description": "Ideal for independent singles & debut music releases."
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "badge": "Rising Talent",
+      "price_inr": 25000,
+      "purchased_credits": 25000,
+      "bonus_credits": 3500,
+      "total_credits": 28500,
+      "is_popular": false,
+      "description": "Accelerate multi-song rollouts and reel campaigns."
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "badge": "Most Popular 🔥",
+      "price_inr": 50000,
+      "purchased_credits": 50000,
+      "bonus_credits": 10000,
+      "total_credits": 60000,
+      "is_popular": true,
+      "description": "Full EP marketing, influencer blasts & playlisting."
+    },
+    {
+      "id": "scale",
+      "name": "Scale",
+      "badge": "Label & Enterprise",
+      "price_inr": 100000,
+      "purchased_credits": 100000,
+      "bonus_credits": 25000,
+      "total_credits": 125000,
+      "is_popular": false,
+      "description": "Massive album rollouts, movie promo & custom strategy."
+    }
+  ],
+  "artist_services_categories": [
+    { "id": "influencer_marketing", "title": "Influencer Marketing", "count": "5000+ Creators", "icon": "Users" },
+    { "id": "pages_marketing", "title": "Meme & Music Pages", "count": "1200+ Pages", "icon": "Instagram" },
+    { "id": "spotify_playlisting", "title": "Spotify Playlisting", "count": "Top Curators", "icon": "Music" },
+    { "id": "youtube_meta_ads", "title": "YouTube & Meta Ads", "count": "Targeted Reach", "icon": "TrendingUp" },
+    { "id": "movie_marketing", "title": "Movie Marketing", "count": "Pan-India Reach", "icon": "Film" },
+    { "id": "ai_studio", "title": "AI & Creative Studio", "count": "Album Art & Visuals", "icon": "Sparkles" },
+    { "id": "youtube_growth", "title": "YouTube Channel Growth", "count": "SEO & Subscribers", "icon": "Youtube" },
+    { "id": "pr_media", "title": "PR & Digital Press", "count": "Top Publications", "icon": "Newspaper" }
+  ],
+  "image_urls": {
+    "hero_concert": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "hero_stage_crowd": "https://images.unsplash.com/photo-1565035010268-a3816f98589a?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "studio_console": "https://images.unsplash.com/photo-1483000805330-4eaf0a0d82da?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "studio_producer": "https://images.unsplash.com/photo-1618609377864-68609b857e90?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "influencer_1": "https://images.unsplash.com/photo-1758613653735-9d7e87996110?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "influencer_2": "https://images.unsplash.com/photo-1631002724711-d1ae3cf651b0?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "influencer_3": "https://images.unsplash.com/photo-1648493696785-c0b27b0d93a5?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "influencer_4": "https://images.unsplash.com/photo-1676578732408-134d55bc408d?crop=entropy&cs=srgb&fm=jpg&q=85"
+  },
+  "testing_requirements": {
+    "data_testid_rule": "ALL interactive elements (buttons, links, form fields, filter tabs, modal triggers, card action buttons, credit recharge buttons, dropdown items) MUST include an explicit data-testid attribute in kebab-case.",
+    "example_test_ids": [
+      "data-testid='public-header-get-started-btn'",
+      "data-testid='role-select-artist-card'",
+      "data-testid='pricing-package-pro-buy-btn'",
+      "data-testid='artist-dashboard-wallet-recharge-btn'",
+      "data-testid='influencer-card-add-to-campaign-btn'",
+      "data-testid='campaign-cart-brief-submit-btn'",
+      "data-testid='creator-dashboard-withdraw-btn'",
+      "data-testid='b2b-dashboard-request-proposal-btn'",
+      "data-testid='admin-sidebar-module-campaigns'"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use standard React JSX (.js/.jsx) with Tailwind CSS.",
+    "Ensure consistent light theme with clean card hierarchy across Public Site, Artist Dashboard, Creator Dashboard, B2B Dashboard, and Admin Panel.",
+    "Gradient accent must be applied tastefully to CTAs, badges, credit highlights, active tabs, and hover states — never full background washes.",
+    "Support all required role views with a quick Role Switcher bar in top nav during preview/demo so evaluator can easily toggle between Public Site, Artist, Creator, B2B, and Admin.",
+    "Include rich demo data for Influencers, Pages, Campaigns, Artists, Creators, B2B Projects, Admin Modules, and Portfolio Case Studies."
+  ]
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin
+Disallow: /artist
+Disallow: /creator
+Disallow: /enterprise
+Allow: /
+
+Sitemap: https://crossmedianetworks.com/sitemap.xml
